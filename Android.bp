@@ -9,6 +9,7 @@ soong_namespace {
         "hardware/pixelworks/interfaces",
         "hardware/qcom-caf/sm8550",
         "hardware/qcom-caf/wlan",
+	"hardware/qcom-caf/common/libqti-perfd-client",
         "vendor/oneplus/benz",
         "vendor/qcom/opensource/commonsys/display",
         "vendor/qcom/opensource/commonsys-intf/display",
@@ -12883,6 +12884,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libperfgluelayer",
     owner: "oneplus",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -15359,38 +15361,9 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqti-perfd-client",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqti-perfd-client.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "vendor.qti.hardware.perf@2.2",
-                "vendor.qti.hardware.perf@2.3",
-                "libhidlbase",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libqti-perfd",
     owner: "oneplus",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -34306,6 +34279,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.qti.hardware.perf-hal-service",
     owner: "oneplus",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -34621,14 +34595,6 @@ sh_binary {
     owner: "oneplus",
     src: "proprietary/vendor/bin/init.qcom.class_core.sh",
     filename: "init.qcom.class_core.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qcom.post_boot",
-    owner: "oneplus",
-    src: "proprietary/vendor/bin/init.qcom.post_boot.sh",
-    filename: "init.qcom.post_boot.sh",
     soc_specific: true,
 }
 
