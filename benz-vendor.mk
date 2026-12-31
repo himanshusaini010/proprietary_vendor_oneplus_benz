@@ -2551,3 +2551,5 @@ PRODUCT_BOOT_JARS += \
 PRODUCT_COPY_FILES += \
     vendor/oneplus/benz/proprietary/odm/etc/temperature_profile/sys_thermal_control_config.xml:$(TARGET_COPY_OUT_ODM)/etc/temperature_profile/sys_thermal_control_config.xml \
     vendor/oneplus/benz/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf
+
+PRODUCT_PACKAGES += libui_oplus
