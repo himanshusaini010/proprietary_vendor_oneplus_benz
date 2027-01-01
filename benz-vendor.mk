@@ -1651,9 +1651,9 @@ PRODUCT_PACKAGES += \
     libperfioctl \
     libperipheral_client \
     libpolygon \
-#     libpwirisfeature \
-#     libpwirisfeaturehal \
-#     libpwirishal \
+    libpwirisfeature \
+    libpwirisfeaturehal \
+    libpwirishal \
     libpwirishalwrapper \
     libqc2audio_base \
     libqc2audio_basecodec \
@@ -2459,6 +2459,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
     vendor.qti.hardware.factory@1.0-service \
     vendor.qti.hardware.limits@1.2-service \
+    vendor.qti.hardware.perf@2.0 \
+    vendor.qti.hardware.perf@2.1 \
+    vendor.qti.hardware.perf@2.2 \
+    vendor.qti.hardware.perf@2.3 \
     vendor.qti.hardware.perf-hal-service \
     vendor.qti.hardware.qseecom@1.0-service \
     vendor.qti.hardware.sensorscalibrate@1.0-service \
